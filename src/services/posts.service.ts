@@ -1,7 +1,7 @@
-import { PostRepository, FindPostsOptions } from '../repositories/posts.repository.js';
-import { UserRepository } from '../repositories/users.repository.js';
-import { Post } from '../types/index.js';
-import { NotFoundError, BadRequestError } from './errors.js';
+import { PostRepository, FindPostsOptions } from '../repositories/posts.repository.ts';
+import { UserRepository } from '../repositories/users.repository.ts';
+import { Post } from '../types/index.ts';
+import { NotFoundError, BadRequestError } from './errors.ts';
 
 export class PostsService {
   static async find(options: FindPostsOptions): Promise<Post[]> {

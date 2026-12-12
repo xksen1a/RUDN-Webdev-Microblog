@@ -1,5 +1,5 @@
-import pool from '../db/client.js';
-import { Post } from '../types/index.js';
+import pool from '../db/client.ts';
+import { Post } from '../types/index.ts';
 
 export interface FindPostsOptions {
   authorId?: number;

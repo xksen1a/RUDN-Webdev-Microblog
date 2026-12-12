@@ -1,6 +1,6 @@
-import { UserRepository } from '../repositories/users.repository.js';
-import { User } from '../types/index.js';
-import { NotFoundError, ConflictError } from './errors.js';
+import { UserRepository } from '../repositories/users.repository.ts';
+import { User } from '../types/index.ts';
+import { NotFoundError, ConflictError } from './errors.ts';
 
 export class UsersService {
   static async getAll(): Promise<User[]> {

@@ -1,5 +1,5 @@
-import pool from '../db/client.js';
-import { Comment } from '../types/index.js';
+import pool from '../db/client.ts';
+import { Comment } from '../types/index.ts';
 
 export class CommentRepository {
   static async getByPostId(postId: number): Promise<Comment[]> {

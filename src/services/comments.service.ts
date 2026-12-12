@@ -1,8 +1,8 @@
-import { CommentRepository } from '../repositories/comments.repository.js';
-import { PostRepository } from '../repositories/posts.repository.js';
-import { UserRepository } from '../repositories/users.repository.js';
-import { Comment } from '../types/index.js';
-import { NotFoundError, BadRequestError } from './errors.js';
+import { CommentRepository } from '../repositories/comments.repository.ts';
+import { PostRepository } from '../repositories/posts.repository.ts';
+import { UserRepository } from '../repositories/users.repository.ts';
+import { Comment } from '../types/index.ts';
+import { NotFoundError, BadRequestError } from './errors.ts';
 
 export class CommentsService {
   static async getByPostId(postId: number): Promise<Comment[]> {

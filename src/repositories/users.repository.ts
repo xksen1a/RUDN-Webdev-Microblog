@@ -1,5 +1,5 @@
-import pool from '../db/client.js';
-import { User } from '../types/index.js';
+import pool from '../db/client.ts';
+import { User } from '../types/index.ts';
 
 export class UserRepository {
   static async getAll(): Promise<User[]> {

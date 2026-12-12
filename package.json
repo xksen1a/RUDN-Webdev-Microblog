@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node --watch --env-file=.env src/index.ts",
-    "db:reset": "node --env-file=.env src/db/reset.js"
-  },
+  "dev": "tsx watch --env-file=.env index.ts",
+  "db:reset": "tsx --env-file=.env src/db/reset.ts"
+},
   "dependencies": {
     "express": "^4.21.1",
     "pg": "^8.13.1"
@@ -14,6 +14,7 @@
     "@types/express": "^5.0.0",
     "@types/node": "^22.10.1",
     "@types/pg": "^8.11.10",
+    "tsx": "^4.23.15",
     "typescript": "^5.7.2"
   }
 }

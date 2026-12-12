@@ -1,7 +1,7 @@
 import { Router } from 'express';
-import { PostsController } from '../controllers/posts.controller.js';
-import { CommentsController } from '../controllers/comments.controller.js';
-import { validateIdParam, validatePostBody, validateCommentBody } from '../middleware/validation.middleware.js';
+import { PostsController } from '../controllers/posts.controller.ts';
+import { CommentsController } from '../controllers/comments.controller.ts';
+import { validateIdParam, validatePostBody, validateCommentBody } from '../middleware/validation.middleware.ts';
 
 export const postsRouter = Router();
 

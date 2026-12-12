@@ -1,6 +1,6 @@
 import { Router } from 'express';
-import { CommentsController } from '../controllers/comments.controller.js';
-import { validateIdParam, validateCommentBody } from '../middleware/validation.middleware.js';
+import { CommentsController } from '../controllers/comments.controller.ts';
+import { validateIdParam, validateCommentBody } from '../middleware/validation.middleware.ts';
 
 export const commentsRouter = Router();
 

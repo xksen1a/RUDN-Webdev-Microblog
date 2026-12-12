@@ -1,6 +1,6 @@
 import { Request, Response, NextFunction } from 'express';
-import { UsersService } from '../services/users.service.js';
-import { NotFoundError, ConflictError, BadRequestError } from '../services/errors.js';
+import { UsersService } from '../services/users.service.ts';
+import { NotFoundError, ConflictError, BadRequestError } from '../services/errors.ts';
 
 export class UsersController {
   static async getAll(req: Request, res: Response, next: NextFunction): Promise<void> {

@@ -1,6 +1,6 @@
 import { Request, Response, NextFunction } from 'express';
-import { CommentsService } from '../services/comments.service.js';
-import { NotFoundError, BadRequestError } from '../services/errors.js';
+import { CommentsService } from '../services/comments.service.ts';
+import { NotFoundError, BadRequestError } from '../services/errors.ts';
 
 export class CommentsController {
   static async getByPostId(req: Request, res: Response, next: NextFunction): Promise<void> {

@@ -1,6 +1,6 @@
 import { Request, Response, NextFunction } from 'express';
-import { PostsService } from '../services/posts.service.js';
-import { NotFoundError, BadRequestError } from '../services/errors.js';
+import { PostsService } from '../services/posts.service.ts';
+import { NotFoundError, BadRequestError } from '../services/errors.ts';
 
 export class PostsController {
   static async find(req: Request, res: Response, next: NextFunction): Promise<void> {
